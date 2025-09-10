@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Single Price Grid Component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    body{
+            background-color: hsl(204, 43%, 93%)
+
+    }
+    main{
+      font-family: "Karla", sans-serif;
+      /* background-color: aquamarine; */
+      /* border: 1px solid salmon; */
+      width: 50%;
+      margin: 200px auto;
+      border-radius: 5px;
+
+      /* display: grid;
+      grid-template-columns: 1fr 1fr; */
+       display: grid;
+      grid-template-columns: repeat(2, 1fr); /* 4 equal columns */
+      /* gap: 10px; spacing between grid items */
+      box-shadow: 10px 10px 7px hsl(218, 22%, 67%, .2);
+      overflow: hidden; 
+    }
+
+     div{
+      background-color: hsl(179, 62%, 43%);
+      color: hsl(204, 43%, 93%);
+       padding: 1rem;
+       box-sizing: border-box; 
+       /* border: 1px solid saddlebrown; */
+        
+    }
+
+    div:nth-child(1){
+      /* background-color: blueviolet; */
+      grid-column: 1 / -1; /* span across all columns */
+  background: white;
+      
+    }
+
+     div:nth-child(1) h3{
+     color: hsl(179, 62%, 43%);
+      
+    }
+     div:nth-child(1) p:nth-child(2){
+     color: hsl(71, 73%, 54%);
+      
+    }
+
+         div:nth-child(1) p:nth-child(3){
+     color: hsl(218, 22%, 67%)
+      
+    }
+
+    
+   
+
+
+       div:nth-child(2) {
+     color: hsl(204, 43%, 93%);
+     width: 100%;
+      
+}
+      div:nth-child(2)  p:nth-child(2){
+     display: flex;
+     justify-content: flex-start;
+    
+     align-items: center;
+      
+}
+
+
+ul {
+  list-style:  none;
+  padding: 0;
+ 
+
+}
+
+.price{
+  font-size: 2rem;
+  padding-right: 5px;
+}
+
+button{
+  background-color: hsl(71, 73%, 54%);
+  border: none;
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  color: hsl(204, 43%, 93%);
+  border-radius: 5px;
+  font-weight: 700;
+}
+     @media screen and (max-width: 375px) {
+  main {
+   grid-template-columns: 1fr; 
+   width: 80%;
+  }
+}
+  </style>
+</head>
+<body>
+  <main>
+    <div>
+   <h3> Join our community</h3>
+
+  <p>30-day, hassle-free money back guarantee</p>
+
+  <p>Gain access to our full library of tutorials along with expert code reviews. 
+  Perfect for any developers who are serious about honing their skills.</p>
+
+  </div>
+<div>
+   <p> Monthly Subscription</p>
+
+  <p ><span class="price">&dollar;29</span> <span>per month</span></p>
+
+  <p>Full access for less than &dollar;1 a day</p>
+
+<button>  Sign Up</button>
+
+</div>
+  <div>
+   <p>Why Us</p>
+
+  <ul>
+  <li>Tutorials by industry experts</li>
+  <li> &amp; expert code review</li>
+  <li>Coding exercises</li>
+  <li>Access to our GitHub repos</li>
+  <li>Community forum</li>
+  <li>Flashcard decks</li>
+  <li>New videos every week  </li>
+  </ul>
+  </div>
+  </main>
+  
+  <!-- <footer>
+    <p class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by <a href="#">Your Name Here</a>.
+    </p>
+  </footer> -->
+</body>
+</html>
